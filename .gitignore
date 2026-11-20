@@ -13,3 +13,7 @@ Desktop.ini
 # Terraform
 .terraform/
 *.tfstate*
+
+# Node
+node_modules/
+dist/

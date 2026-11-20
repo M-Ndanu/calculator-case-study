@@ -1,0 +1,14 @@
+{
+  "name": "scm-caseapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SCM calculator case-study app",
+  "scripts": {
+    "lint": "htmlhint \"app/**/*.html\"",
+    "build": "node build.js",
+    "start": "node dist/index.js"
+  },
+  "devDependencies": {
+    "htmlhint": "^1.9.2"
+  }
+}
