@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: scm-caseapp
+spec:
+  selector:
+    app: scm-caseapp
+  ports:
+    - port: 80
+      targetPort: 3000
+  type: ClusterIP

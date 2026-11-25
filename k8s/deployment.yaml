@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: scm-caseapp
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: scm-caseapp
+  template:
+    metadata:
+      labels:
+        app: scm-caseapp
+    spec:
+      containers:
+        - name: scm-caseapp
+          image: scm-caseapp:1.0.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 3000
